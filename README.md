@@ -24,4 +24,4 @@ An enterprise-level Event Management System built with **ASP.NET Core MVC** and 
 - Warning logs when no data matches the query
 - Architecture designed for scalability and maintainability
 
-## 📂 ِAnoin Architecture Structure
+## 📂Onion Architecture Structure
